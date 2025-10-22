@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تفاصيل الفعالية — دليل فعاليات المدينة</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="assets/img/logo.png" alt="logo" width="40" height="40" class="me-2 rounded-circle">
+          <div>
+            <div class="brand-title">دليل فعاليات المدينة</div>
+            <div class="brand-sub">كل ما يحدث بالقرب منك</div>
+          </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          </ul>
+          <button id="toggleDark" class="btn btn-sm btn-outline-secondary ms-2">الوضع الليلي</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="container my-4">
+    <div class="row g-4">
+
+      <!-- محتوى الفعالية -->
+      <div class="col-lg-8">
+        <!-- Carousel -->
+        <div id="eventCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <!-- الصور ستضاف ديناميكيًا -->
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#eventCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">السابق</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#eventCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">التالي</span>
+          </button>
+        </div>
+
+        <!-- تفاصيل الفعالية -->
+        <h2 class="text-end" id="eventName"></h2>
+        <p class="text-end text-muted" id="eventDateFull"></p>
+        <p class="text-end" id="eventDescription"></p>
+
+        <div class="mb-3 text-end">
+          <button class="btn btn-outline-primary">شارك</button>
+          <button class="btn btn-primary">أضف للتقويم</button>
+        </div>
+
+        <!-- فعاليات ذات صلة -->
+        <h5 class="text-end mt-4">فعاليات ذات صلة</h5>
+        <div class="row g-3" id="relatedEvents">
+          <!-- ستملأ ديناميكيًا -->
+        </div>
+      </div>
+
+      <!-- الشريط الجانبي -->
+      <aside class="col-lg-4">
+        <div class="card p-3 text-end">
+          <h6>معلومات سريعة</h6>
+          <p id="eventDateShort" class="small mb-1"></p>
+          <p id="eventPlace" class="small mb-1"></p>
+          <p id="eventCategory" class="small mb-1"></p>
+          <img id="eventImage" class="img-fluid rounded" alt="">
+        </div>
+        <div class="card mt-3 p-3 text-end">
+          <h6>خريطة</h6>
+          <img id="eventImage1" class="img-fluid" alt="map">
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+ <footer class="bg-dark text-white py-4 mt-5">
+  <div class="container">
+    <div class="row">
+      <!-- العمود 1 -->
+      <div class="col-md-4">
+        <h5>دليل فعاليات المدينة</h5>
+        <p>منصة هدفها ربط المجتمع بالفعاليات المحلية: ثقافة، موسيقى، رياضة والمزيد.</p>
+      </div>
+
+      <!-- العمود 2 -->
+      <div class="col-md-4">
+        <h5>روابط سريعة</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none"><i class="fas fa-home me-2"></i>الرئيسية</a></li>
+          <li><a href="events.html" class="text-white text-decoration-none"><i class="fas fa-calendar-alt me-2"></i>الفعاليات</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none"><i class="fas fa-info-circle me-2"></i>عن الدليل</a></li>
+          <li><a href="contact.html" class="text-white text-decoration-none"><i class="fas fa-envelope me-2"></i>اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <!-- العمود 3 -->
+      <div class="col-md-4">
+        <h5>تواصل معنا</h5>
+        <p><i class="fas fa-envelope me-2 text-primary"></i> info@example.com</p>
+        <p><i class="fas fa-phone me-2 text-primary"></i> 012-3456789</p>
+        <div class="social-links mt-2">
+          <a href="#" class="text-white me-2 fs-5"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-2 fs-5"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-2 fs-5"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-secondary">
+
+    <!-- القسم السفلي -->
+    <div class="text-center small">
+      <p class="mb-0">© 2025 دليل فعاليات المدينة — جميع الحقوق محفوظة.</p>
+      <p>تم إنشاء هذا الموقع كجزء من مشروع مقرر <strong>BWP401</strong></p>
+
+      <div class="team-list d-inline-block mt-3 text-start">
+        <h6 class="text-decoration-underline mb-2 text-center">فريق العمل</h6>
+        <ul class="list-unstyled mb-0">
+          <li><i class="fas fa-user me-2 text-primary"></i> خالد محمد الدياب</li>
+          <li><i class="fas fa-user me-2 text-primary"></i> حلا ضياء مره</li>
+          <li><i class="fas fa-user me-2 text-primary"></i> جويل لبيب عبد اللطيف</li>
+          <li><i class="fas fa-user me-2 text-primary"></i> شهد زياد رفاعي</li>
+          <li><i class="fas fa-user me-2 text-primary"></i> ولاء إبراهيم حسين</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- أيقونات Font Awesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <!-- Scroll to top -->
+  <button id="scrollTopBtn" class="btn btn-primary">↑</button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    let events = [
+      {
+        id: 1,
+        event_like: "25 ايلول · دار الاوبيرة دمشق ",
+        name: "مهرجان القلم الذهبي للادب الشاب",
+        date: "4 اذار · 18:00 — 21:00 ·  المركز الثقافي العربي",
+        description: "• الوصف: مهرجان أدبي مخصص للشباب لعرض نتاجاتهم الشعرية والقصصية مع ورش تطوير. "+  
+        "• الفئة المستهدفة: طلاب الجامعات، كتّاب شباب، محبو الأدب." +
+        "• أبرز الفقرات: أمسيات شعرية، جلسات قراءة قصص قصيرة، ورشة كتابة إبداعية."+
+        "• سعر التذكرة: مجاني."+
+        "• المنظم: اتحاد شبيبة الثورة + مبادرة “أدب الغد”."+
+        "• تواصل : youthlit@syriaculture.fake"
+        ,
+        category: "ثقافة",
+        images: [
+          "assets/img/img17.jpg",
+          "assets/img/img18.jpg",
+          "assets/img/img17.jpg"
+        ],
+        image1: "assets/img/map1.jpg"
+      }, 
+       {
+        id: 2,
+        event_like: "20 أكتوبر · دار الاوبرا ",
+        name: "  مهرجان دمشق للمسيقى الشرقية",
+        date: "25 ايلول · 18:00 — 21:00 ·  دار الاوبرا",
+        description: 
+       " • الوصف: مهرجان سنوي يحتفي بالموسيقا الشرقية والآلات التراثية مثل العود والقانون والناي." +
+        "• الفئة المستهدفة: عشاق الطرب، طلاب المعاهد الموسيقية، الجمهور العام."+
+        "• أبرز الفقرات: حفلات موسيقية، ورش تعليم العزف، ندوات عن تاريخ الموسيقا الشرقية."+
+        "• سعر التذكرة: 50000 ل.س للتذكرة اليومية، 200000 ل.س لباقات المهرجان." +
+        "• المنظم: المعهد العالي للموسيقا بالتعاون مع وزارة الثقافة."+
+        "• تواصل : info@damascusmusicfest.fake"
+        ,
+        category: "موسيقى",
+        images: [
+          "assets/img/img1.jpg",
+          "assets/img/img2.jpg",
+          "assets/img/img26.jpg"
+        ],
+        image1: "assets/img/map2.jpg"
+      },
+       {
+        id: 3,
+        event_like: "1 ايار · ريف  السوسداء",
+        name: "  سباق الدراجات عبر ريف السويداء ",
+        date: "1 ايار · 10:00 — 01:00 · ريف السويداء  ",
+        description:" الوصف: سباق دراجات هوائية يمر بقرى جبل العرب لتعريف المشاركين بالطبيعة والريف."+
+        "• الفئة المستهدفة: دراجون محترفون وهواة."+
+        "• أبرز الفقرات: سباق 40 كلم للهواة، 100 كلم للمحترفين، محطات استراحة للتعرف على التراث."+
+        "• سعر التذكرة: 25000 ل.س للهواة، 50000 ل.س للمحترفين."+
+        "• المنظم: نادي الدراجات السوري + مجلس مدينة السويداء."+
+        "• تواصل : cycling@as-suwaida.fake"
+        ,
+        category: "رياضة",
+        images: [
+           "assets/img/img9.jpg",
+          "assets/img/img10.jpg",
+          "assets/img/img27.jpg"
+        ],
+        image1: "assets/img/map3.jpg"
+      },
+       {
+        id: 4,
+        event_like: "20 أكتوبر · قلعة دمشق",
+        name: "  مهرجان احياء سوريا للتراث و الفنون ",
+        date: "3 تشرين اول · 18:00 — 21:00 ·  قلعة دمشق",
+        description: "• الوصف: فعالية ثقافية لإحياء التراث السوري عبر الموسيقا، الرقص، الفنون البصرية."+
+        "• الفئة المستهدفة: السياح، المجتمع المحلي، الباحثون في التراث."+
+        "• أبرز الفقرات: عروض فولكلورية، معرض للحرف اليدوية، محاضرات عن التراث."+
+        "• سعر التذكرة: 30000 ل.س للتذكرة اليومية، 70000 ل.س للبطاقة الكاملة."+
+        "• المنظم: الهيئة العامة للتراث السوري."+
+        " • تواصل : palmyraheritage@festival.fake"
+        ,
+        category: "ثقافة",
+        images: [
+           "assets/img/img19.jpg",
+          "assets/img/img20.jpg",
+          "assets/img/img28.jpg"
+          ],
+        image1: "assets/img/map4.jpg"
+      },
+       {
+        id: 5,
+        event_like: "20 تموز · مسرح القلعة ",
+        name: "مهرجان حلب للقدود و الموشحات   ",
+        date: "20  تموز · 18:00 — 21:00 · مسرح القلعة  ",
+        description: "• الوصف: فعالية موسيقية لإحياء القدود الحلبية والموشحات الأندلسية بمشاركة فنانين محليين."+
+        "• الفئة المستهدفة: محبو التراث، طلاب الموسيقا، الجمهور المحلي.0"+
+        "• أبرز الفقرات: حفلات لفرق الطرب، أمسيات إنشاد، محاضرات عن تاريخ القدود."+
+        " • سعر التذكرة: 40000 ل.س للتذكرة اليومية، 100000 ل.س لحضور كامل "+
+        "• المنظم: مديرية الثقافة بحلب."+
+        "• تواصل : tickets@qodudhalabiya.fake"           
+        ,
+        category: "موسيقى",
+        images: [
+          "assets/img/img3.jpg",
+          "assets/img/img4.jpg",
+          "assets/img/img29.jpg"
+             ],
+        image1: "assets/img/map5.jpg"
+      },
+       {
+        id: 6,
+        event_like: "7 حزيران ·  ساحة الامويين",
+        name: "   دوري دمشق لكرة السلة 3 *3 ",
+        date: "7 حزيران · 18:00 — 21:00 · ساحة الامويين ",
+        description: "• الوصف: بطولة كرة سلة مفتوحة للشباب بنظام 3 ضد 3، في الهواء الطلق."+
+        "• الفئة المستهدفة: لاعبو كرة السلة الهواة، جمهور رياضي."+
+        "• أبرز الفقرات: مباريات سريعة، مسابقة رميات ثلاثية، عرض “دانك شو”."+
+        "• سعر التذكرة: 15000 ل.س لليوم، المشاركة بالفرق 30000 ل.س."+
+        "• المنظم: الاتحاد السوري لكرة السلة."+
+        "• تواصل : basket3x3@syriasport.fak"
+        ,
+        category: "رياضة",
+        images: [
+         "assets/img/img11.jpg",
+         "assets/img/img12.jpg",
+         "assets/img/img30.jpg"
+              ],
+        image1: "assets/img/map2.jpg"
+      },
+       {
+        id: 7,
+        event_like: "10 اب ·  المدرج الروماني",
+        name: " مهرجان بصرى الدولي للمسرح و المسيقة   ",
+        date: "10 اب  · 18:00 — 21:00 ·  المدرج الروماني",
+        description: "• الوصف: مهرجان ثقافي على مدرج بصرى الروماني يجمع المسرح والعروض الموسيقية."+
+        "• الفئة المستهدفة: الجمهور العام، المسرحيون، السياح."+
+        "• أبرز الفقرات: عروض مسرحية، حفلات موسيقية، معارض فنية."+
+        "• سعر التذكرة: 60000 ل.س للتذكرة اليومية، 250000 ل.س لحضور جميع الفعاليات."+
+        "• المنظم: وزارة الثقافة السورية + جمعيات فنية مستقلة."+
+        "• تواصل : info@bosrafestival.fake"
+        ,
+        category: "ثقافة",
+        images: [
+          "assets/img/img21.jpg",
+          "assets/img/img22.jpg",
+          "assets/img/img31.jpg"
+             ],
+        image1: "assets/img/map7.jpg"
+      },
+       {
+        id: 8,
+        event_like: "10 اب ·  كورنيش الفرات",
+        name: "ليالي الفرات الموسيقية   ",
+        date: "10 اب · 18:00 — 21:00 ·  كرنيش الفرات",
+        description: "• الوصف: مهرجان موسيقي على ضفاف نهر الفرات يجمع بين الفلكلور والموسيقا الحديثة."+
+        "• الفئة المستهدفة: العائلات، الشباب، السياح."+
+        "• أبرز الفقرات: حفلات فلكلور بدوي، موسيقا شعبية ممزوجة بألحان حديثة، رقص جماعي."+
+        "• سعر التذكرة: 30000 ل.س لليوم الواحد."+
+        "• المنظم: مديرية ثقافة دير الزور + مبادرة “أصوات من الفرات" +
+        "• تواصل : euphratesmusic@dzfest.fake"
+        ,
+        category: "موسيقى",
+        images: [
+          "assets/img/img5.jpg",
+          "assets/img/img6.jpg",
+          "assets/img/img32.jpg"   ],
+        image1: "assets/img/map8.jpg"
+      },
+       {
+        id: 9,
+        event_like: "5 تموز ·  شاطئ طرطوس",
+        name: "  بطولة طرطوس لكرة القدم الشاطئية ",
+        date: "5 تموز  · 8:00 — 1:00 ·  شاطئ طرطوس",
+        description: "• الوصف: بطولة صيفية لكرة القدم الشاطئية بمشاركة فرق محلية ومجتمعية."+
+        "• الفئة المستهدفة: عشاق كرة القدم، العائلات، السياح المحليون."+
+        "• أبرز الفقرات: مباريات يومية، مسابقات مهارات كرة، أنشطة للأطفال، حفلات مسائية."+
+        "• سعر التذكرة: 20000 ل.س لليوم الواحد، 70000 ل.س للبطولة كاملة."+
+        "• المنظم: نادي الساحل الرياضي + بلدية طرطوس."+
+        "• تواصل : beachsoccer@tartoussport.fake"
+        ,
+        category: "رياضة",
+        images: [
+         "assets/img/img13.jpg",
+          "assets/img/img14.jpg",
+          "assets/img/img33.jpg"      ],
+        image1: "assets/img/map9.jpg"
+      },
+       {
+        id: 10,
+        event_like: "15 تشرين الثاني ·  المكتبة الوطنية السورية",
+        name: "معرض دمشق للكتاب المستقل ",
+        date: "15 تشرين الثاني  · 18:00 — 21:00 ·  المكتبة الوطنية السورية",
+        description: "• الوصف: معرض للكتب يركز على دور نشر صغيرة ومستقلة، مع ورش وجلسات حوار."+
+        "• الفئة المستهدفة: القراء، الكتّاب الشباب، الطلاب."+
+        "• أبرز الفقرات: توقيع كتب جديدة، ندوات مع مؤلفين، ورش كتابة."+
+        "• سعر التذكرة: الدخول مجاني."+
+        "• المنظم: اتحاد الكتّاب السوريين بالتعاون مع مبادرة “الكتاب للجميع”."+
+        " • تواصل : contact@damascusbookindie.fake"
+        ,
+        category: "ثقافة",
+        images: [
+          "assets/img/img23.jpg",
+          "assets/img/img24.jpg",
+          "assets/img/img34.jpg"      ],
+        image1: "assets/img/map10.jpg"
+      },
+       {
+        id: 11,
+        event_like: "6 نيسان ·  المدينة الجامعية",
+        name: "  مهرجان الشباب للموسيقا العصرية ",
+        date: "6 نيسان · 18:00 — 21:00 ·  المدينة الجامعية",
+        description: " • الوصف: فعالية موسيقية موجهة للشباب لعرض فرق روك، راب، وجاز."+
+        "• الفئة المستهدفة: طلاب الجامعات، عشاق الموسيقا الحديثة."+
+        "• أبرز الفقرات: حفلات فرق شبابية، مسابقة “أفضل أغنية أصلية”، ورش إنتاج موسيقي."+
+        " • سعر التذكرة: 20000 ل.س لليوم، 30000 ل.س للتذكرتين."+
+        "• المنظم: اتحاد الطلبة + مبادرة “إيقاع الشباب”."+
+        "• تواصل وهمي: youthbeats@halabmusic.fake"
+        ,
+        category: "موسيقى",
+        images: [
+          "assets/img/img7.jpg",
+          "assets/img/img8.jpg",
+          "assets/img/img35.jpg"  
+          ],
+        image1: "assets/img/map11.jpg"
+      },
+       {
+        id: 12,
+        event_like: "10 نيسان · جبال اللاذقية ",
+        name: " ماراثون اللاذقية الجبلي ",
+        date: "10 نيسان · 11:00 —03:00 ·  جبال اللاذقية",
+        description: " • الوصف: سباق ماراثون على مسارات جبلية طبيعية مع فعاليات رياضية وترفيهية."+
+        "• أبرز الفقرات: سباقات (5، 10، 21، 42 كلم)، سباق أطفال، منصات موسيقية على المسار."+
+        " • سعر التذكرة: 10000 ل.س للمشاركة في سباق قصير، 25000 ل.س للماراثون الكامل."+
+        "• المنظم: الاتحاد السوري لألعاب القوى + مبادرة “رياضة للجميع”."+
+        "• تواصل : run@latakia-marathon.fake"
+        ,
+        category: "رياضة",
+        images: [
+          "assets/img/img16.jpg",
+          "assets/img/img15.jpg",
+          "assets/img/img36.jpg"
+             ],
+        image1: "assets/img/map12.jpg"
+      }
+    ];
+
+    // جلب id من الرابط
+    const params = new URLSearchParams(window.location.search);
+    const id = parseInt(params.get("id"));
+    const event = events.find(e => e.id === id);
+
+    if (event) {
+      // تعبئة النصوص
+      document.getElementById("eventName").textContent = event.name;
+      document.getElementById("eventDateFull").textContent = event.date;
+      document.getElementById("eventDescription").textContent = event.description;
+      document.getElementById("eventDateShort").textContent = "التاريخ: " + event.date.split("·")[0].trim();
+      document.getElementById("eventPlace").textContent = "المكان: " + event.date.split("·")[2].trim();
+      document.getElementById("eventCategory").textContent = "التصنيف: " + event.category;
+      document.getElementById("eventImage").src = event.image;
+      document.getElementById("eventImage1").src = event.image1;
+
+      // بناء الكاروسيل ديناميكيًا
+      const carouselInner = document.querySelector("#eventCarousel .carousel-inner");
+      carouselInner.innerHTML = "";
+      event.images.forEach((img, index) => {
+        const div = document.createElement("div");
+        div.className = "carousel-item" + (index === 0 ? " active" : "");
+        div.innerHTML = `<img src="${img}" class="d-block w-100 rounded" alt="">`;
+        carouselInner.appendChild(div);
+      });
+
+// بناء فعالية ذات صلة واحدة فقط
+const related = document.getElementById("relatedEvents");
+const relatedEvent = events.find(e => e.category === event.category && e.id !== id);
+
+if (relatedEvent) {
+  const col = document.createElement("div");
+  col.className = "col-12 col-md-8 mx-auto"; // لتكون أصغر ومتوسطة العرض
+  col.innerHTML = `
+    <div class="card text-end shadow-sm" style="max-width: 400px; margin: 0 auto;">
+      <img src="${relatedEvent.images[0]}" class="card-img-top rounded" alt="">
+      <div class="card-body p-2">
+        <h6 class="card-title small mb-1">${relatedEvent.name}</h6>
+        <p class="card-text text-muted small mb-2">${relatedEvent.event_like}</p>
+        <a href="event.html?id=${relatedEvent.id}" class="btn btn-sm btn-outline-primary">التفاصيل</a>
+      </div>
+    </div>
+  `;
+  related.appendChild(col);
+} else {
+  related.innerHTML = `<p class="text-muted text-center small">لا توجد فعاليات مشابهة حاليًا.</p>`;
+}
+
+
+    } else {
+      document.querySelector(".col-lg-8").innerHTML = "<p class='text-center'>لم يتم العثور على الفعالية.</p>";
+    }
+    
+// تفعيل الأزرار (شارك + أضف للتقويم)
+document.addEventListener("DOMContentLoaded", () => {
+  const shareBtn = document.querySelector(".btn-outline-primary");
+  const addToCalendarBtn = document.querySelector(".btn-primary");
+
+  // زر أضف للتقويم
+  addToCalendarBtn.addEventListener("click", () => {
+    alert("✅ تمت الإضافة إلى التقويم بنجاح!");
+  });
+
+  // زر المشاركة
+  shareBtn.addEventListener("click", async () => {
+    const eventUrl = window.location.href;
+    const eventTitle = document.getElementById("eventName").textContent;
+
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: eventTitle,
+          text: "دعوة لحضور هذه الفعالية:",
+          url: eventUrl
+        });
+      } catch (err) {
+        console.log("تم إلغاء المشاركة:", err);
+      }
+    } else {
+      navigator.clipboard.writeText(eventUrl);
+      alert("📋 تم نسخ رابط الفعالية، يمكنك مشاركته الآن!");
+    }
+  });
+});
+
+  </script>
+</body>
+</html>

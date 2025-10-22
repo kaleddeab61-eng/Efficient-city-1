@@ -1,0 +1,66 @@
+/* ملف التنسيقات styles.css: يحتوي على الألوان والتصميم العام للموقع */
+
+/* styles.css - تصميم احترافي وبسيط للمشروع */
+:root{
+  --primary:#0d6efd;
+  --accent:#ff7a00;
+  --bg:#f8f9fa;
+  --card:#ffffff;
+  --text:#222;
+  --muted:#6c757d;
+}
+body{
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.brand-title{font-weight:700;}
+.brand-sub{font-size:12px;color:var(--muted);}
+
+/* Hero slider style */
+.hero-carousel .carousel-item{
+  height: 320px;
+  background-size: cover;
+  background-position: center;
+}
+.hero-overlay{
+  background: rgba(0,0,0,0.35);
+  color: #fff;
+  padding: 2rem;
+}
+
+/* Event cards */
+.event-card img{height:180px;object-fit:cover;}
+.badge-cat{background:var(--accent);color:white}
+
+/* Footer */
+.footer a{ text-decoration:none; }
+
+/* Responsive tweaks */
+@media(min-width:992px){
+  .hero-carousel .carousel-item{height:420px;}
+}
+
+/* Dark mode */
+body.dark-mode{
+  background:#121212;
+  color:#eee;
+}
+body.dark-mode .navbar,
+body.dark-mode .footer{
+  background:#1e1e1e !important;
+}
+body.dark-mode .card{
+  background:#2a2a2a;
+  color:#eee;
+}
+/* Scroll to top button */
+#scrollTopBtn{
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  z-index:99;
+  display:none;
+}
